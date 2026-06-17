@@ -1,0 +1,61 @@
+\begin{thebibliography}{1}
+
+\bibitem{Taylor1961}
+L.~R. Taylor.
+\newblock Aggregation, variance and the mean.
+\newblock {\em Nature}, 189(4766):732--735, 1961.
+
+\bibitem{Ballester2022}
+Rub\'{e}n Ballester, Xavier~Arnal Clemente, C.~Casacuberta, Meysam Madadi,
+  Ciprian Corneanu, and Sergio Escalera.
+\newblock Predicting the generalization gap in neural networks using
+  topological data analysis.
+\newblock {\em Neurocomputing}, 596:127787, 2022.
+
+\bibitem{Lotfi2022}
+Sanae Lotfi, Marc Finzi, Sanyam Kapoor, Andres Potapczynski, Micah Goldblum,
+  and Andrew~Gordon Wilson.
+\newblock Pac-bayes compression bounds so tight that they can explain
+  generalization.
+\newblock {\em Advances in Neural Information Processing Systems}, 35, 2022.
+
+\bibitem{Jiang2020}
+Yiding Jiang, Parth Natekar, Manik Sharma, Sumukh~K. Aithal, D.~Kashyap,
+  N.~Subramanyam, Carlos Lassance, Daniel~M. Roy, Gintare~Karolina Dziugaite,
+  Suriya Gunasekar, Isabelle Guyon, Pierre Foret, Hossein Mobahi, Behnam
+  Neyshabur, and Samy Bengio.
+\newblock Methods and analysis of the first competition in predicting
+  generalization of deep learning.
+\newblock {\em Advances in Neural Information Processing Systems}, 33:170--190,
+  2020.
+
+\bibitem{Xu2015}
+Meng Xu.
+\newblock Taylor's power law: before and after 50 years of scientific scrutiny.
+\newblock {\em arXiv preprint arXiv:1505.02033}, 2015.
+
+\bibitem{Natekar2020}
+Parth Natekar and Manik Sharma.
+\newblock Always generalize: Learning robust neural networks.
+\newblock Technical report, PGDL Competition Report, 2020.
+\newblock NeurIPS 2020 Competition: Predicting Generalization in Deep Learning.
+
+\bibitem{Alstott2014}
+Jeff Alstott, Ed~Bullmore, and Dietmar Plenz.
+\newblock powerlaw: a python package for analysis of heavy-tailed
+  distributions.
+\newblock {\em PLoS ONE}, 9(1):e85777, 2014.
+
+\bibitem{Clauset2009}
+Aaron Clauset, Cosma~Rohilla Shalizi, and M.~E.~J. Newman.
+\newblock Power-law distributions in empirical data.
+\newblock {\em SIAM Review}, 51(4):661--703, 2009.
+
+\bibitem{PyTorchForwardHooks}
+Stanford University.
+\newblock Pytorch forward hooks tutorial.
+\newblock \url{https://web.stanford.edu/~nanbhas/blog/forward-hooks-pytorch/},
+  2024.
+\newblock Accessed 2024.
+
+\end{thebibliography}

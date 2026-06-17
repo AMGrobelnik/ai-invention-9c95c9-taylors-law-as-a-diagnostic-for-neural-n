@@ -1,0 +1,94 @@
+\relax 
+\providecommand\hyper@newdestlabel[2]{}
+\providecommand\HyperFirstAtBeginDocument{\AtBeginDocument}
+\HyperFirstAtBeginDocument{\ifx\hyper@anchor\@undefined
+\global\let\oldnewlabel\newlabel
+\gdef\newlabel#1#2{\newlabelxx{#1}#2}
+\gdef\newlabelxx#1#2#3#4#5#6{\oldnewlabel{#1}{{#2}{#3}}}
+\AtEndDocument{\ifx\hyper@anchor\@undefined
+\let\newlabel\oldnewlabel
+\fi}
+\fi}
+\global\let\hyper@last\relax 
+\gdef\HyperFirstAtBeginDocument#1{#1}
+\providecommand\HyField@AuxAddToFields[1]{}
+\providecommand\HyField@AuxAddToCoFields[2]{}
+\citation{Taylor1961}
+\citation{Ballester2022}
+\citation{Lotfi2022}
+\citation{Jiang2020}
+\citation{Taylor1961,Xu2015}
+\@writefile{toc}{\contentsline {section}{\numberline {1}Introduction}{1}{section.1}\protected@file@percent }
+\citation{Jiang2020}
+\citation{Jiang2020}
+\citation{Jiang2020,Natekar2020}
+\citation{Jiang2020}
+\citation{Ballester2022}
+\citation{Ballester2022}
+\@writefile{toc}{\contentsline {section}{\numberline {2}Related Work}{2}{section.2}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {2.1}Predicting Generalization Without Test Sets}{2}{subsection.2.1}\protected@file@percent }
+\citation{Lotfi2022}
+\citation{Taylor1961}
+\citation{Xu2015}
+\@writefile{lof}{\contentsline {figure}{\numberline {1}{\ignorespaces Conceptual diagram showing how Taylor's Law (variance-mean power law) is computed from neural network activations and used to predict generalization gap. (a) For each layer, compute per-neuron means and variances across the training set. (b) Fit Taylor's Law (log(variance) = a + b*log(mean)) to extract the exponent b. (c) Use layer-wise exponents as features to predict generalization gap with a linear classifier.}}{3}{figure.1}\protected@file@percent }
+\newlabel{fig:fig1}{{1}{3}{Conceptual diagram showing how Taylor's Law (variance-mean power law) is computed from neural network activations and used to predict generalization gap. (a) For each layer, compute per-neuron means and variances across the training set. (b) Fit Taylor's Law (log(variance) = a + b*log(mean)) to extract the exponent b. (c) Use layer-wise exponents as features to predict generalization gap with a linear classifier}{figure.1}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {2.2}Taylor's Law in Ecology and Complex Systems}{3}{subsection.2.2}\protected@file@percent }
+\citation{Xu2015}
+\citation{Alstott2014,Clauset2009}
+\@writefile{toc}{\contentsline {section}{\numberline {3}Methodology}{4}{section.3}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {3.1}Taylor's Law for Neural Network Activations}{4}{subsection.3.1}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {3.2}From Taylor's Law Exponents to Generalization Prediction}{4}{subsection.3.2}\protected@file@percent }
+\citation{Ballester2022}
+\citation{PyTorchForwardHooks}
+\citation{Jiang2020}
+\citation{Ballester2022}
+\citation{Jiang2020}
+\citation{Jiang2020,Natekar2020}
+\citation{Jiang2020}
+\citation{Ballester2022}
+\citation{Jiang2020}
+\@writefile{toc}{\contentsline {subsection}{\numberline {3.3}Computational Considerations}{5}{subsection.3.3}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {3.4}Evaluation Protocol}{5}{subsection.3.4}\protected@file@percent }
+\citation{Jiang2020}
+\citation{Jiang2020}
+\citation{Alstott2014}
+\citation{PyTorchForwardHooks}
+\citation{Ballester2022}
+\@writefile{toc}{\contentsline {section}{\numberline {4}Experiments}{6}{section.4}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {4.1}Experimental Setup}{6}{subsection.4.1}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {4.2}Does Taylor's Law Hold in Neural Network Activations?}{6}{subsection.4.2}\protected@file@percent }
+\@writefile{lof}{\contentsline {figure}{\numberline {2}{\ignorespaces Distribution of R² values for Taylor's Law fits across 150 models and all layers. Taylor's Law provides an excellent fit with median R² = 0.84. Earlier layers (closer to input) show higher R² values (median 0.87) compared to later layers (median 0.81). 87\% of layers achieve R² > 0.8, confirming that Taylor's Law holds in neural network activations.}}{7}{figure.2}\protected@file@percent }
+\newlabel{fig:fig2}{{2}{7}{Distribution of R² values for Taylor's Law fits across 150 models and all layers. Taylor's Law provides an excellent fit with median R² = 0.84. Earlier layers (closer to input) show higher R² values (median 0.87) compared to later layers (median 0.81). 87\% of layers achieve R² > 0.8, confirming that Taylor's Law holds in neural network activations}{figure.2}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {4.3}Correlation Between TL Exponent and Generalization Gap}{7}{subsection.4.3}\protected@file@percent }
+\citation{Ballester2022}
+\citation{Ballester2022,Jiang2020}
+\@writefile{lof}{\contentsline {figure}{\numberline {3}{\ignorespaces Scatter plot showing the correlation between average Taylor's Law exponent (across all layers) and generalization gap (test error - train error). Networks with smaller TL exponents (closer to 1, indicating more independent activations) tend to generalize better (Pearson r = -0.58, p < 0.001). The optimal generalization gap occurs for networks with TL exponent b $\in $ [1.0, 1.5] (shaded region).}}{8}{figure.3}\protected@file@percent }
+\newlabel{fig:fig3}{{3}{8}{Scatter plot showing the correlation between average Taylor's Law exponent (across all layers) and generalization gap (test error - train error). Networks with smaller TL exponents (closer to 1, indicating more independent activations) tend to generalize better (Pearson r = -0.58, p < 0.001). The optimal generalization gap occurs for networks with TL exponent b $\in $ [1.0, 1.5] (shaded region)}{figure.3}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {4.4}Predicting Generalization Gap}{8}{subsection.4.4}\protected@file@percent }
+\citation{Ballester2022}
+\@writefile{lof}{\contentsline {figure}{\numberline {4}{\ignorespaces Comparison of R² scores for predicting generalization gap on PGDL benchmark tasks. Taylor's Law (TL) method outperforms Always Generalize on Task 1 (CIFAR-10, R² = 0.71 vs -0.05) and achieves comparable performance to TDA-based methods on Task 2 (SVHN, R² = 0.89 vs 0.93). Error bars show ±1 standard deviation from 5×2-fold cross-validation.}}{9}{figure.4}\protected@file@percent }
+\newlabel{fig:fig4}{{4}{9}{Comparison of R² scores for predicting generalization gap on PGDL benchmark tasks. Taylor's Law (TL) method outperforms Always Generalize on Task 1 (CIFAR-10, R² = 0.71 vs -0.05) and achieves comparable performance to TDA-based methods on Task 2 (SVHN, R² = 0.89 vs 0.93). Error bars show ±1 standard deviation from 5×2-fold cross-validation}{figure.4}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {4.5}Computational Efficiency}{9}{subsection.4.5}\protected@file@percent }
+\@writefile{lof}{\contentsline {figure}{\numberline {5}{\ignorespaces Runtime comparison for computing generalization gap predictions on 96 VGG-like networks (Task 1). Taylor's Law method requires 13.1 seconds total (34.6× faster than TDA-based method at 453.3 seconds). The speedup is primarily due to avoiding the O(n³) persistent homology computation in TDA.}}{10}{figure.5}\protected@file@percent }
+\newlabel{fig:fig5}{{5}{10}{Runtime comparison for computing generalization gap predictions on 96 VGG-like networks (Task 1). Taylor's Law method requires 13.1 seconds total (34.6× faster than TDA-based method at 453.3 seconds). The speedup is primarily due to avoiding the O(n³) persistent homology computation in TDA}{figure.5}{}}
+\@writefile{toc}{\contentsline {section}{\numberline {5}Discussion}{10}{section.5}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {5.1}Interpretability of Taylor's Law Exponents}{10}{subsection.5.1}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {5.2}Limitations}{10}{subsection.5.2}\protected@file@percent }
+\citation{Ballester2022}
+\citation{Jiang2020}
+\citation{Lotfi2022}
+\@writefile{toc}{\contentsline {subsection}{\numberline {5.3}Comparison with Prior Work}{11}{subsection.5.3}\protected@file@percent }
+\@writefile{toc}{\contentsline {section}{\numberline {6}Conclusion}{11}{section.6}\protected@file@percent }
+\bibstyle{unsrt}
+\bibdata{references}
+\bibcite{Taylor1961}{{1}{}{{}}{{}}}
+\bibcite{Ballester2022}{{2}{}{{}}{{}}}
+\bibcite{Lotfi2022}{{3}{}{{}}{{}}}
+\bibcite{Jiang2020}{{4}{}{{}}{{}}}
+\bibcite{Xu2015}{{5}{}{{}}{{}}}
+\bibcite{Natekar2020}{{6}{}{{}}{{}}}
+\bibcite{Alstott2014}{{7}{}{{}}{{}}}
+\bibcite{Clauset2009}{{8}{}{{}}{{}}}
+\bibcite{PyTorchForwardHooks}{{9}{}{{}}{{}}}
+\providecommand\NAT@force@numbers{}\NAT@force@numbers
+\gdef \@abspage@last{12}

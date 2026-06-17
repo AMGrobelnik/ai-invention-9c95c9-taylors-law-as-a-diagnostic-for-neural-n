@@ -1,0 +1,16 @@
+{
+  "title": "Taylor's Law as a Diagnostic for Neural Network Generalization - LaTeX Paper Generation",
+  "summary": "Successfully created a publication-ready LaTeX paper with BibTeX from the provided paper_text and available_figures. The paper includes: (1) Title, abstract, and keywords; (2) Introduction with problem statement and contributions; (3) Related work covering PGDL competition methods and Taylor's Law background; (4) Methodology with formalization of Taylor's Law for neural networks; (5) Experiments section with 5 subsections covering validation, correlation analysis, prediction results, and computational efficiency; (6) Discussion with interpretability analysis and limitations; (7) Conclusion and References. All 5 figures from available_figures were included at their appropriate placeholders (fig1-5), with proper figure* or figure environments based on aspect ratios. The references.bib file was created with 9 BibTeX entries (6 from Semantic Scholar API, 3 manually created). The paper.tex compiles successfully to paper.pdf (12 pages) with all citations resolved. Verification confirmed: 5 \\includegraphics commands in paper.tex matching 5 figure files in figures/ directory.",
+  "out_expected_files": {
+    "paper_tex_path": "paper.tex",
+    "paper_pdf_path": "paper.pdf",
+    "references_bib_path": "references.bib",
+    "figure_paths": [
+      "figures/fig1_v0.jpg",
+      "figures/fig2_v0.jpg",
+      "figures/fig3_v0.jpg",
+      "figures/fig4_v0.jpg",
+      "figures/fig5_v0.jpg"
+    ]
+  }
+}
